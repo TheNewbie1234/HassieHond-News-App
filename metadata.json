@@ -1,0 +1,5 @@
+{
+  "name": "HassieHond News",
+  "description": "A smart news aggregator that scans for top headlines 3 times a day, providing concise summaries and key points.",
+  "requestFramePermissions": []
+}
